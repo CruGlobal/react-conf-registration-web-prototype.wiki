@@ -1,8 +1,8 @@
-[ ] Address
-[ ] campus
-[ ] Checkbox
-[ ] Date
-[ ] Email
+* Address
+* campus
+* Checkbox
+* Date
+* Email
 * Gender
 * Name
 * Number
