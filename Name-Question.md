@@ -1,4 +1,4 @@
-`
+```
 <div class="row">
   <div class="col-sm-6 stacked-spacing-col-sm">
     <input
@@ -25,4 +25,4 @@
     />
   </div>
 </div>
-`
+```
